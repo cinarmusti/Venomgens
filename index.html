@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VenomGens | Resmi Web Sitesi</title>
+    <style>
+        /* VenomGens Yeşil ve Siyah Teması */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b0f0b;
+            color: #e1e8e1;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #131a13;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,255,0,0.05);
+            border: 2px solid #1f331f;
+        }
+
+        /* Ölümsüzlük Totemi Simgesi (Emoji) */
+        .totem-icon {
+            font-size: 50px;
+            margin-bottom: 10px;
+            display: inline-block;
+            filter: drop-shadow(0 0 10px #e1b12c);
+        }
+
+        h1 {
+            color: #2ed573;
+            font-size: 32px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 800;
+        }
+
+        .subtitle {
+            color: #a4b0be;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        /* Özellik Kartları */
+        .card {
+            background: #192219;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            border-left: 4px solid #2ed573;
+            text-align: left;
+        }
+
+        .card h3 {
+            color: #fff;
+            margin-bottom: 6px;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .card p {
+            color: #ced6e0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* IP Kopyalama Kutusu */
+        .ip-box {
+            background: #1e2d1e;
+            padding: 15px;
+            border-radius: 10px;
+            font-family: monospace;
+            font-size: 16px;
+            color: #2ed573;
+            margin: 20px 0;
+            border: 2px dashed #2ed573;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* Butonlar */
+        .btn {
+            display: block;
+            background: #2ed573;
+            color: #050805;
+            padding: 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 12px;
+            font-size: 16px;
+            border: none;
+            width: 100%;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: #26af5f;
+            transform: translateY(-2px);
+        }
+
+        .btn-discord {
+            background: #5865F2;
+            color: #fff;
+        }
+
+        .btn-discord:hover {
+            background: #4752C4;
+        }
+
+        .btn-admin {
+            background: #e1b12c;
+            color: #000;
+        }
+
+        .btn-admin:hover {
+            background: #c89b23;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Sunucu Logo ve Başlık -->
+        <div class="totem-icon">🗿</div> <!-- Minecraft Totemini temsil eden simge -->
+        <h1>VenomGens</h1>
+        <p class="subtitle">Madeni Kas, Sıkıştır, Güçlen ve Arenaya Hükmet!</p>
+
+        <!-- IP Adresi (Tıklayınca Kopyalar) -->
+        <div class="ip-box" onclick="navigator.clipboard.writeText('venomgens.minefort.com'); alert('IP Adresi Kopyalandı: venomgens.minefort.com')">
+            IP: venomgens.minefort.com <br>
+            <span style="font-size: 11px; color: #a4b0be; font-weight: normal;">(Kopyalamak için tıkla)</span>
+        </div>
+
+        <!-- Sunucu Sistemleri -->
+        <div class="card">
+            <h3>💎 Kas ve Sıkıştır (Compress)</h3>
+            <p>Gens alanına gelerek jeneratörlerinden madenlerini kas! Topladığın madenleri <b>Compress (Sıkıştırma)</b> sistemiyle birleştirerek çok daha değerli eşyalar ve özel edit itemler satın al.</p>
+        </div>
+
+        <div class="card">
+            <h3>☁️ Cloud Gens & 🪶 Elytra Gens</h3>
+            <p>Standart jeneratörlerden sıkıldın mı? Bulutların üzerindeki <b>Cloud Gens</b> ve göklerde süzülerek kasılabileceğin <b>Elytra Gens</b> alanlarında jeneratör hızını ve kazancını katla!</p>
+        </div>
+
+        <div class="card">
+            <h3>⚔️ Boss Arena</h3>
+            <p>Kastığın güçlü eşyalarla kendini kanıtlama vakti! <b>Boss Arena</b> alanına git, devasa canavarlarla savaş ve sunucunun en nadir ödüllerini kap.</p>
+        </div>
+
+        <!-- Butonlar -->
+        <!-- NOT: # işaretlerini kendi linklerinle değiştirmeyi unutma -->
+        <a href="https://discord.gg/LINKIN" class="btn btn-discord" target="_blank">💬 Discord Sunucumuza Katıl</a>
+        <a href="https://forms.google.com/LINKIN" class="btn btn-admin" target="_blank">👑 Adminlik / Yetkili Başvurusu Yap</a>
+
+    </div>
+
+</body>
+</html>
